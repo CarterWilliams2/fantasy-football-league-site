@@ -1,13 +1,18 @@
-import { BrowserRouter, Routes, Route, Link} from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Newsletter from "./features/newsletter/Newsletter";
+import Poll from "./features/poll/Poll";
 
 function App() {
   return (
     <BrowserRouter>
       <h1>BB Fantasy</h1>
       <ol>
-        <li><Link to="/newsletter">Newsletter</Link></li>
-        <li>BB Poll</li>
+        <li>
+          <Link to="/newsletter">Newsletter</Link>
+        </li>
+        <li>
+          <Link to="/poll">BB Poll</Link>
+        </li>
         <li>Final Standing Projections</li>
         <li>Trade Tool</li>
         <li>Start/Sit Tool</li>
@@ -15,6 +20,7 @@ function App() {
 
       <Routes>
         <Route path="/newsletter" element={<Newsletter />} />
+        <Route path="/poll" element={<Poll />} />
       </Routes>
     </BrowserRouter>
   );
