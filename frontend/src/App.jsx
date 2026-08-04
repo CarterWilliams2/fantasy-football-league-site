@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Newsletter from "./features/newsletter/Newsletter";
 import Poll from "./features/poll/Poll";
+import Projections from "./features/projections/projections";
 
 function App() {
   return (
@@ -13,7 +14,9 @@ function App() {
         <li>
           <Link to="/poll">BB Poll</Link>
         </li>
-        <li>Final Standing Projections</li>
+        <li><Link to="/projections">
+        Final Standing Projections
+        </Link></li>
         <li>Trade Tool</li>
         <li>Start/Sit Tool</li>
       </ol>
@@ -21,6 +24,7 @@ function App() {
       <Routes>
         <Route path="/newsletter" element={<Newsletter />} />
         <Route path="/poll" element={<Poll />} />
+        <Route path="/projections" element={<Projections />} />
       </Routes>
     </BrowserRouter>
   );
