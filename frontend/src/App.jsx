@@ -3,6 +3,7 @@ import Newsletter from "./features/newsletter/Newsletter";
 import Poll from "./features/poll/Poll";
 import Projections from "./features/projections/Projections";
 import StartSitTool from "./features/startSitTool/StartSitTool";
+import TradeTool from "./features/tradeTool/TradeTool";
 
 function App() {
   return (
@@ -18,7 +19,7 @@ function App() {
         <li>
           <Link to="/projections">Final Standing Projections</Link>
         </li>
-        <li>Trade Tool</li>
+        <li><Link to="/trade-tool">Trade Tool</Link></li>
         <li>
           <Link to="/start-sit-tool">Start/Sit Tool</Link></li>
       </ol>
@@ -28,6 +29,7 @@ function App() {
         <Route path="/poll" element={<Poll />} />
         <Route path="/projections" element={<Projections />} />
         <Route path="/start-sit-tool" element={<StartSitTool />} />
+        <Route path="/trade-tool" element={<TradeTool />} />
       </Routes>
     </BrowserRouter>
   );
